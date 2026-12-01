@@ -479,6 +479,19 @@ PROJECTS,R00000221,"NMDC - Redim Project, Al Hamriya",ca,NMDC LTS - L.L.C - S.P.
 PROJECTS,R00000222,MKBH - Burj Al Arab Beach,ca,M K B H BUILDING MATERAILS TRA,,,R222,R00000222 | MKBH - Burj Al Arab Beach | R222,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
 PROJECTS,R00000223,VAN OORD - Al Amerah,ca,Van Oord Middle East Ltd,,,R223,R00000223 | VAN OORD - Al Amerah | R223,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
 PROJECTS,R00000224,BDI - Dubai Island,ca,BDI Marine Constructing L.L.C,,,R224,R00000224 | BDI - Dubai Island | R224,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000225,NMDC - Dhadna,CA,NMDC LTS - L.L.C - S.P.C,Wietse Schaefer,,R225,R00000225 | NMDC - Dhadna | R225,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000227,"VAN OORD - Naia Island, Sand Sieving",CA,Van Oord Middle East Ltd DubaiBranch,Kobe Peeters,,R227,"R00000227 | VAN OORD - Naia Island, Sand Sieving | R227",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000229,"ARCHIRODON - Elmreisa, Libya",CA,ARCHIRODON CONSTRUCTION (OVERSEAS) COMPANY LIMITED,Wietse Schaefer,,R229,"R00000229 | ARCHIRODON - Elmreisa, Libya | R229",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000230,IMECO - Borouge Gasco,CA,International Mechanical & Electrical Company WLL,Wietse Schaefer,,R230,R00000230 | IMECO - Borouge Gasco | R230,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000231,NMDC - NEB Marine Works,CA,NMDC LTS - L.L.C - S.P.C,Wietse Schaefer,,R231,R00000231 | NMDC - NEB Marine Works | R231,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000233,AMTC - Madinat Zayed West,CA,Al Malihi Transporting & Contracting - Sole Proprietorship LLC,Wietse Schaefer,,R233,R00000233 | AMTC - Madinat Zayed West | R233,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000234,Sea Anchor - Dubai Creek Harbour,CA,Sea Anchor Contracting LLC,Wietse Schaefer,,R234,R00000234 | Sea Anchor - Dubai Creek Harbour | R234,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000235,GALFAR - Habshan,CA,Galfar Engineering & ContractingW.L.L. Emirates,Wietse Schaefer,,R235,R00000235 | GALFAR - Habshan | R235,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000237,Excel Astra - Fujairah,CA,Excel Astra Engineering & Construction L.L.C.,Wietse Schaefer,,R237,R00000237 | Excel Astra - Fujairah | R237,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000239,THK Gallery - Marble Blocks Hauling Works,CA,THK GALLERY,Wietse Schaefer,,R239,R00000239 | THK Gallery - Marble Blocks Hauling Works | R239,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000226,Manifa - Jazan Demolition,,Manifa Petroleum Services,Siebe Janssen,In progress,R226,R00000226 | Manifa - Jazan Demolition | R226,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000238,Al Qaryan - Al Khobar,,"Al-Qaryan Group for Trade, Industry, and Contracting",Siebe Janssen,In progress,R238,R00000238 | Al Qaryan - Al Khobar | R238,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
+PROJECTS,R00000240,Forza Nova - Aramco Jazan Demolition,,FORZA NOVA Company,Siebe Janssen,In progress,R240,R00000240 | Forza Nova - Aramco Jazan Demolition | R240,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,PROJECTS,Sheet,FALSE
 LOCATION,ProjectID,ProjectName,ProjectID Abb,Location,,,Formula used,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 LOCATION,ICAD III,Abu dhabi,ICAD III,ICAD III | Abu dhabi,,,"=TEXTJOIN("" | "", TRUE, [@ProjectID], [@[ProjectID Abb]], [@ProjectName])",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 LOCATION,Jubail Yard,"Easter province, KSA",Jubail Yard,"Jubail Yard | Easter province, KSA",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
@@ -651,14 +664,14 @@ LOCATION,J00000311,Penta Global - MEI Works Buhasa,J311,J00000311 | J311 | Penta
 LOCATION,J00000312,APT Global - RAK Maritime City Yard,J312,J00000312 | J312 | APT Global - RAK Maritime City Yard,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 LOCATION,J00000313,Rotary Eng - RELA Methanol Project,J313,J00000313 | J313 | Rotary Eng - RELA Methanol Project,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 LOCATION,J00000314,Sarens Nass - Taziz Methanol Project,J314,J00000314 | J314 | Sarens Nass - Taziz Methanol Project,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
-LOCATION,R00000226,Manifa - Jazan Demolition,R226,R00000226 | R226 | Manifa - Jazan Demolition,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
-LOCATION,J00000040,GAC - GAC Logistic Depot yard,J40,J00000040 | J40 | GAC - GAC Logistic Depot yard,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
-LOCATION,J00000078,Navayuga Engineering - Floresta Gardens,J78,J00000078 | J78 | Navayuga Engineering - Floresta Gardens,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
-LOCATION,J00000216,QCON - Shell GTL SD,J216,J00000216 | J216 | QCON - Shell GTL SD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
-LOCATION,J00000221,Qatalum - Long term rental 30 & 60T,J221,J00000221 | J221 | Qatalum - Long term rental 30 & 60T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
-LOCATION,J00000240,CCC - NFE EPC-1 Package,J240,J00000240 | J240 | CCC - NFE EPC-1 Package,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
-LOCATION,J00000247,Samsung - LNG NFXP EPC-2,J247,J00000247 | J247 | Samsung - LNG NFXP EPC-2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
-LOCATION,J00000252,Tekfen - Offsites 2 NFE EPC-1 Project,J252,J00000252 | J252 | Tekfen - Offsites 2 NFE EPC-1 Project,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000233,Manifa - Jazan Demolition,R233,R00000233 | R233 | Manifa - Jazan Demolition,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000234,GAC - GAC Logistic Depot yard,R234,R00000234 | R234 | GAC - GAC Logistic Depot yard,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000235,Navayuga Engineering - Floresta Gardens,R235,R00000235 | R235 | Navayuga Engineering - Floresta Gardens,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000237,QCON - Shell GTL SD,R237,R00000237 | R237 | QCON - Shell GTL SD,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000239,Qatalum - Long term rental 30 & 60T,R239,R00000239 | R239 | Qatalum - Long term rental 30 & 60T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000226,CCC - NFE EPC-1 Package,R226,R00000226 | R226 | CCC - NFE EPC-1 Package,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000238,Samsung - LNG NFXP EPC-2,R238,R00000238 | R238 | Samsung - LNG NFXP EPC-2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000240,Tekfen - Offsites 2 NFE EPC-1 Project,R240,R00000240 | R240 | Tekfen - Offsites 2 NFE EPC-1 Project,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 LOCATION,J00000283,CCC - NFS EPC Package 2 LNG Trains,J283,J00000283 | J283 | CCC - NFS EPC Package 2 LNG Trains,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 LOCATION,J00000318,Van Vliet - Yard Rental Services,J318,J00000318 | J318 | Van Vliet - Yard Rental Services,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 LOCATION,J00000319,Gulf Experts - Hiring of crane at Qatalum,J319,J00000319 | J319 | Gulf Experts - Hiring of crane at Qatalum,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
@@ -681,6 +694,14 @@ LOCATION,J00000335,Navayuga - Hiring of Crawler Crane in Messaieed,J335,J0000033
 LOCATION,J00000336,Servtech - Qatalum Various Crane Hire,J336,J00000336 | J336 | Servtech - Qatalum Various Crane Hire,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 LOCATION,J00000337,PGCC - Hiring of Supervisor at Dolphin,J337,J00000337 | J337 | PGCC - Hiring of Supervisor at Dolphin,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 LOCATION,J00000338,Samsung - Rental Services for EPC2 Start-Up,J338,J00000338 | J338 | Samsung - Rental Services for EPC2 Start-Up,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000233,AMTC - Madinat Zayed West,R233,R00000233 | R233 | AMTC - Madinat Zayed West,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000234,Sea Anchor - Dubai Creek Harbour,R234,R00000234 | R234 | Sea Anchor - Dubai Creek Harbour,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000235,GALFAR - Habshan,R235,R00000235 | R235 | GALFAR - Habshan,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000237,Excel Astra - Fujairah,R237,R00000237 | R237 | Excel Astra - Fujairah,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000239,THK Gallery - Marble Blocks Hauling Works,R239,R00000239 | R239 | THK Gallery - Marble Blocks Hauling Works,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000226,Manifa - Jazan Demolition,R226,R00000226 | R226 | Manifa - Jazan Demolition,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000238,Al Qaryan - Al Khobar,R238,R00000238 | R238 | Al Qaryan - Al Khobar,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
+LOCATION,R00000240,Forza Nova - Aramco Jazan Demolition,R240,R00000240 | R240 | Forza Nova - Aramco Jazan Demolition,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,LOCATION,Sheet,FALSE
 REQUESTER,DisplayName,CompanyName,EmailAddress,OfficeLocation,JobTitle,Request Prefix,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,REQUESTER,Sheet,FALSE
 REQUESTER,Zubaida Al Farsi,Aertssen Machinery Services,zubaida.alfarsi@aertssen.be,AMS - Abu Dhabi,Branch Manager,ZUFA,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,REQUESTER,Sheet,FALSE
 REQUESTER,Zenios Zeniou,Aertssen Machinery Services Ltd,zenonas.zeniou@aertssen.be,AMS - Cyprus,Finance Manager,ZEZE,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,REQUESTER,Sheet,FALSE
@@ -884,6 +905,7 @@ REQUESTER,Zavier Zubery,Aertssen Machinery Services,zavier.zubery@aertssen.be,AM
 REQUESTER,Florianne Santos,Aertssen Machinery Services,florianne.santos@aertssen.be,AMS - Philippines,Workshop Admin,FLSA,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,REQUESTER,Sheet,FALSE
 REQUESTER,Medylyn Sales,Aertssen Machinery Services,medylyn.sales@aertssen.be,AMS - Qatar,Receptionist/HR Administrator,MESA,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,REQUESTER,Sheet,FALSE
 REQUESTER,Jobin Joseph,Aertssen Machinery Services,jobin.joseph@aertssen.be,AMS - Abu Dhabi,Store Keeper,JOJO,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,REQUESTER,Sheet,FALSE
+REQUESTER,Lukas Siudak,Aertssen Machinery Services,lukas.siudak@aertssen.be,AMS - Duba,Expat Mechanic,LUSI,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,REQUESTER,Sheet,FALSE
 WAREHOUSE REP,DisplayName,CompanyName,EmailAddress,OfficeLocation,JobTitle,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,WAREHOUSE REP,Sheet,FALSE
 WAREHOUSE REP,Imam Santoso,Aertssen Machinery Services,imam.santoso@aertssen.be,AMS - Abu Dhabi,Store Keeper,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,WAREHOUSE REP,Sheet,FALSE
 WAREHOUSE REP,Sumith Lal,Aertssen Machinery Services,sumith.lal@aertssen.be,AMS - Duba,Store Picker,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,WAREHOUSE REP,Sheet,FALSE
@@ -6622,6 +6644,19 @@ T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000221,R221,"NMDC - Redim Project, Al Hamri
 T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000222,R222,MKBH - Burj Al Arab Beach,ca,M K B H BUILDING MATERAILS TRA,,,R00000222 | MKBH - Burj Al Arab Beach | R222,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
 T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000223,R223,VAN OORD - Al Amerah,ca,Van Oord Middle East Ltd,,,R00000223 | VAN OORD - Al Amerah | R223,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
 T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000224,R224,BDI - Dubai Island,ca,BDI Marine Constructing L.L.C,,,R00000224 | BDI - Dubai Island | R224,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000225,R225,NMDC - Dhadna,CA,NMDC LTS - L.L.C - S.P.C,Wietse Schaefer,,R00000225 | NMDC - Dhadna | R225,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000227,R227,"VAN OORD - Naia Island, Sand Sieving",CA,Van Oord Middle East Ltd DubaiBranch,Kobe Peeters,,"R00000227 | VAN OORD - Naia Island, Sand Sieving | R227",,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000229,R229,"ARCHIRODON - Elmreisa, Libya",CA,ARCHIRODON CONSTRUCTION (OVERSEAS) COMPANY LIMITED,Wietse Schaefer,,"R00000229 | ARCHIRODON - Elmreisa, Libya | R229",,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000230,R230,IMECO - Borouge Gasco,CA,International Mechanical & Electrical Company WLL,Wietse Schaefer,,R00000230 | IMECO - Borouge Gasco | R230,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000231,R231,NMDC - NEB Marine Works,CA,NMDC LTS - L.L.C - S.P.C,Wietse Schaefer,,R00000231 | NMDC - NEB Marine Works | R231,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000233,R233,AMTC - Madinat Zayed West,CA,Al Malihi Transporting & Contracting - Sole Proprietorship LLC,Wietse Schaefer,,R00000233 | AMTC - Madinat Zayed West | R233,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000234,R234,Sea Anchor - Dubai Creek Harbour,CA,Sea Anchor Contracting LLC,Wietse Schaefer,,R00000234 | Sea Anchor - Dubai Creek Harbour | R234,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000235,R235,GALFAR - Habshan,CA,Galfar Engineering & ContractingW.L.L. Emirates,Wietse Schaefer,,R00000235 | GALFAR - Habshan | R235,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000237,R237,Excel Astra - Fujairah,CA,Excel Astra Engineering & Construction L.L.C.,Wietse Schaefer,,R00000237 | Excel Astra - Fujairah | R237,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000239,R239,THK Gallery - Marble Blocks Hauling Works,CA,THK GALLERY,Wietse Schaefer,,R00000239 | THK Gallery - Marble Blocks Hauling Works | R239,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000226,R226,Manifa - Jazan Demolition,,Manifa Petroleum Services,Siebe Janssen,In progress,R00000226 | Manifa - Jazan Demolition | R226,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000238,R238,Al Qaryan - Al Khobar,,"Al-Qaryan Group for Trade, Industry, and Contracting",Siebe Janssen,In progress,R00000238 | Al Qaryan - Al Khobar | R238,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
+T_PROJECTS_1,,,,,,,,,,,,,,,,,,,,,,R00000240,R240,Forza Nova - Aramco Jazan Demolition,,FORZA NOVA Company,Siebe Janssen,In progress,R00000240 | Forza Nova - Aramco Jazan Demolition | R240,,,,,,,,,,,,,,,,,T_PROJECTS_1,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,ICAD III,ICAD III,Abu dhabi,,,,,,ICAD III | Abu dhabi,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,Jubail Yard,Jubail Yard,"Easter province, KSA",,,,,,"Jubail Yard | Easter province, KSA",,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,HPL Yard,HPL,"HPL Yard, Singapore",,,,,,HPL Yard | Singapore,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
@@ -6793,14 +6828,14 @@ T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000311,J311,Penta Global - MEI Works Buhasa,,
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000312,J312,APT Global - RAK Maritime City Yard,,,,,,J00000312 | J312 | APT Global - RAK Maritime City Yard,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000313,J313,Rotary Eng - RELA Methanol Project,,,,,,J00000313 | J313 | Rotary Eng - RELA Methanol Project,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000314,J314,Sarens Nass - Taziz Methanol Project,,,,,,J00000314 | J314 | Sarens Nass - Taziz Methanol Project,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
-T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000226,R226,Manifa - Jazan Demolition,,,,,,R00000226 | R226 | Manifa - Jazan Demolition,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
-T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000040,J40,GAC - GAC Logistic Depot yard,,,,,,J00000040 | J40 | GAC - GAC Logistic Depot yard,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
-T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000078,J78,Navayuga Engineering - Floresta Gardens,,,,,,J00000078 | J78 | Navayuga Engineering - Floresta Gardens,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
-T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000216,J216,QCON - Shell GTL SD,,,,,,J00000216 | J216 | QCON - Shell GTL SD,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
-T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000221,J221,Qatalum - Long term rental 30 & 60T,,,,,,J00000221 | J221 | Qatalum - Long term rental 30 & 60T,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
-T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000240,J240,CCC - NFE EPC-1 Package,,,,,,J00000240 | J240 | CCC - NFE EPC-1 Package,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
-T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000247,J247,Samsung - LNG NFXP EPC-2,,,,,,J00000247 | J247 | Samsung - LNG NFXP EPC-2,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
-T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000252,J252,Tekfen - Offsites 2 NFE EPC-1 Project,,,,,,J00000252 | J252 | Tekfen - Offsites 2 NFE EPC-1 Project,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000233,R233,Manifa - Jazan Demolition,,,,,,R00000233 | R233 | Manifa - Jazan Demolition,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000234,R234,GAC - GAC Logistic Depot yard,,,,,,R00000234 | R234 | GAC - GAC Logistic Depot yard,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000235,R235,Navayuga Engineering - Floresta Gardens,,,,,,R00000235 | R235 | Navayuga Engineering - Floresta Gardens,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000237,R237,QCON - Shell GTL SD,,,,,,R00000237 | R237 | QCON - Shell GTL SD,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000239,R239,Qatalum - Long term rental 30 & 60T,,,,,,R00000239 | R239 | Qatalum - Long term rental 30 & 60T,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000226,R226,CCC - NFE EPC-1 Package,,,,,,R00000226 | R226 | CCC - NFE EPC-1 Package,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000238,R238,Samsung - LNG NFXP EPC-2,,,,,,R00000238 | R238 | Samsung - LNG NFXP EPC-2,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000240,R240,Tekfen - Offsites 2 NFE EPC-1 Project,,,,,,R00000240 | R240 | Tekfen - Offsites 2 NFE EPC-1 Project,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000283,J283,CCC - NFS EPC Package 2 LNG Trains,,,,,,J00000283 | J283 | CCC - NFS EPC Package 2 LNG Trains,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000318,J318,Van Vliet - Yard Rental Services,,,,,,J00000318 | J318 | Van Vliet - Yard Rental Services,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000319,J319,Gulf Experts - Hiring of crane at Qatalum,,,,,,J00000319 | J319 | Gulf Experts - Hiring of crane at Qatalum,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
@@ -6823,6 +6858,14 @@ T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000335,J335,Navayuga - Hiring of Crawler Cran
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000336,J336,Servtech - Qatalum Various Crane Hire,,,,,,J00000336 | J336 | Servtech - Qatalum Various Crane Hire,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000337,J337,PGCC - Hiring of Supervisor at Dolphin,,,,,,J00000337 | J337 | PGCC - Hiring of Supervisor at Dolphin,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_LOCATION,,,,,,,,,,,,,,,,,,,,,,J00000338,J338,Samsung - Rental Services for EPC2 Start-Up,,,,,,J00000338 | J338 | Samsung - Rental Services for EPC2 Start-Up,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000233,R233,AMTC - Madinat Zayed West,,,,,,R00000233 | R233 | AMTC - Madinat Zayed West,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000234,R234,Sea Anchor - Dubai Creek Harbour,,,,,,R00000234 | R234 | Sea Anchor - Dubai Creek Harbour,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000235,R235,GALFAR - Habshan,,,,,,R00000235 | R235 | GALFAR - Habshan,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000237,R237,Excel Astra - Fujairah,,,,,,R00000237 | R237 | Excel Astra - Fujairah,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000239,R239,THK Gallery - Marble Blocks Hauling Works,,,,,,R00000239 | R239 | THK Gallery - Marble Blocks Hauling Works,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000226,R226,Manifa - Jazan Demolition,,,,,,R00000226 | R226 | Manifa - Jazan Demolition,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000238,R238,Al Qaryan - Al Khobar,,,,,,R00000238 | R238 | Al Qaryan - Al Khobar,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
+T_LOCATION,,,,,,,,,,,,,,,,,,,,,,R00000240,R240,Forza Nova - Aramco Jazan Demolition,,,,,,R00000240 | R240 | Forza Nova - Aramco Jazan Demolition,,,,,,,,,,,,,,,,T_LOCATION,Table,FALSE
 T_REQUESTER,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Zubaida Al Farsi,Aertssen Machinery Services,zubaida.alfarsi@aertssen.be,AMS - Abu Dhabi,Branch Manager,ZUFA,,,,,,,,,,T_REQUESTER,Table,FALSE
 T_REQUESTER,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Zenios Zeniou,Aertssen Machinery Services Ltd,zenonas.zeniou@aertssen.be,AMS - Cyprus,Finance Manager,ZEZE,,,,,,,,,,T_REQUESTER,Table,FALSE
 T_REQUESTER,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Yasser Hassan,Aertssen Machinery Services,yasser.hassan@aertssen.be,AMS - Abu Dhabi,Public Relations Officer,YAHA,,,,,,,,,,T_REQUESTER,Table,FALSE
@@ -7025,6 +7068,7 @@ T_REQUESTER,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Zavier Zubery,Aertssen Machinery Servi
 T_REQUESTER,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Florianne Santos,Aertssen Machinery Services,florianne.santos@aertssen.be,AMS - Philippines,Workshop Admin,FLSA,,,,,,,,,,T_REQUESTER,Table,FALSE
 T_REQUESTER,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Medylyn Sales,Aertssen Machinery Services,medylyn.sales@aertssen.be,AMS - Qatar,Receptionist/HR Administrator,MESA,,,,,,,,,,T_REQUESTER,Table,FALSE
 T_REQUESTER,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Jobin Joseph,Aertssen Machinery Services,jobin.joseph@aertssen.be,AMS - Abu Dhabi,Store Keeper,JOJO,,,,,,,,,,T_REQUESTER,Table,FALSE
+T_REQUESTER,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Lukas Siudak,Aertssen Machinery Services,lukas.siudak@aertssen.be,AMS - Duba,Expat Mechanic,LUSI,,,,,,,,,,T_REQUESTER,Table,FALSE
 T_WAREHOUSE_REP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Imam Santoso,Aertssen Machinery Services,imam.santoso@aertssen.be,AMS - Abu Dhabi,Store Keeper,,,,,,,,,,,T_WAREHOUSE_REP,Table,FALSE
 T_WAREHOUSE_REP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Sumith Lal,Aertssen Machinery Services,sumith.lal@aertssen.be,AMS - Duba,Store Picker,,,,,,,,,,,T_WAREHOUSE_REP,Table,FALSE
 T_WAREHOUSE_REP,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Darwin Vincent,Aertssen Machinery Services,darwin.vincent@aertssen.be,AMS - Duba,Store Picker,,,,,,,,,,,T_WAREHOUSE_REP,Table,FALSE
